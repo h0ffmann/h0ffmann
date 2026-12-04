@@ -47,3 +47,9 @@
 - \[UK\] 2026: I redesigned, with DS Lead, all 34 long-term models (2 channels × 17 demographics) as hierarchical heuristic rules. I took them to production on AWS. I resigned on early September 2026
 
 open2work mhoffmannfs [at] gmail (.com)
+
+<!-- cv:skip -->
+<p align="center">
+  <img src="media/git-wrapped-h0ffmann-2026-bento-square.png" alt="2026 Git Wrapped for h0ffmann: 6,034 commits, a 58-day streak, and 55 stars" width="540">
+</p>
+<!-- cv:end -->
