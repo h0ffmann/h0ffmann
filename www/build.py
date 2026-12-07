@@ -42,10 +42,14 @@ def parse(path):
 
 def inline(s, up=""):
     out, last = [], 0
-    for m in re.finditer(r"\[([^\]]+)\]\(([^)\s]+)\)", s):
+    for m in re.finditer(r"(!?)\[([^\]]+)\]\(([^)\s]+)\)", s):
         out.append(html.escape(s[last:m.start()]))
-        href = up + m.group(2)[2:] if m.group(2).startswith("./") else m.group(2)
-        out.append(f'<a href="{html.escape(href)}">{html.escape(m.group(1))}</a>')
+        image, label, target = m.groups()
+        href = up + target[2:] if target.startswith("./") else target
+        if image:
+            out.append(f'<img src="{html.escape(href)}" alt="{html.escape(label)}" style="max-width:100%;height:auto">')
+        else:
+            out.append(f'<a href="{html.escape(href)}">{html.escape(label)}</a>')
         last = m.end()
     out.append(html.escape(s[last:]))
     return "".join(out)
