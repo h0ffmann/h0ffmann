@@ -45,7 +45,7 @@
 - \[US\] 2023 to 2024: fraud prevention on Databricks. L5 engineer and Subject Matter Expert of a loss forecasting product. I reported to the CFO. "Values VIP: Tenacious" award, [February 2024](https://www.linkedin.com/in/mhoffmannbr/overlay/Honor/296067482/treasury/?profileId=ACoAABRG_1kBEWvIwVR2h1bvBys5jFmEBGGv4rw)
 - \[UK\] 2025: ML/MLOps in [TV](https://www.itv.com), rearchitect audience timeseries forecasts for 4 channels, >100 models run by day, indirect contract w/ TXP/UK. SageMaker, MWAA, S3, MLflow, XGBoost and symbolic AI
 - \[UK\] 2026: I redesigned, with DS Lead, all 34 long-term models (2 channels × 17 demographics) as hierarchical heuristic rules. I took them to production on AWS. I resigned on early September 2026
-
+- \[BR\] 2026 ww3-gpu: 12.46x faster than NOAA WW3. Ocean models ported from Fortran to Kokkus OpenMP & CUDA runtimes, 2x and 12x speedups.
 open2work mhoffmannfs [at] gmail (.com)
 
 <!-- cv:skip -->
