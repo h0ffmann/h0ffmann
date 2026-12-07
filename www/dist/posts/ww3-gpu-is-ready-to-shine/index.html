@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>ww3-gpu is ready to shine!</title>
+  <meta name="description" content="I’m sharing the first 24-hour result from ww3-gpu, my WAVEWATCH III project
+with advice from Pedro Veras Guimarães, PhD. The project uses Kokkos to run
+parts of the wave model on a graphics processor. We check the saved model
+outputs against Fortran as the port grows.">
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../../llms.txt">
+  <style>
+html { background: #000; color: #fff; }
+body { max-width: 650px; margin: 0 auto; padding: 12px; font-family: serif; position: relative; }
+h1 { margin: 0; }
+p { margin: 0.25em 0; }
+header, footer { text-align: center; }
+header { padding: 0 76px; min-height: 64px; }
+a { color: #fff; }
+hr { border: 0; border-top: 1px solid #fff; }
+.avatar { position: absolute; top: 12px; left: 12px; width: 64px; height: 64px; border-radius: 50%; border: 2px solid #fff; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="avatar" src="../../avatar.png" width="64" height="64" alt="">
+    <h1>ww3-gpu is ready to shine!</h1>
+    <p>2026-12-06</p>
+  </header>
+  <p>I’m sharing the first 24-hour result from ww3-gpu, my WAVEWATCH III project<br>
+with advice from Pedro Veras Guimarães, PhD. The project uses Kokkos to run<br>
+parts of the wave model on a graphics processor. We check the saved model<br>
+outputs against Fortran as the port grows.</p>
+<p>On the first wind member, resident CUDA took **6.020 seconds** on an RTX<br>
+4090. NOAA Fortran took **75.020 seconds** with 32 OpenMP threads on an<br>
+Intel Core i9-14900. That is a **12.46× speedup**, using the median of three<br>
+runs for each build. The forecast used a 241 × 41 grid at 0.25° and constant<br>
+wind at 8 m/s.<br>
+<a href="https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md">Run details and raw timings</a>.</p>
+<p>The CUDA and Kokkos OpenMP files matched byte for byte. NOAA and Kokkos<br>
+also agreed in every common numeric field. Their NetCDF headers recorded<br>
+different build switches. The full five-member comparison and strict<br>
+regression matrix are still pending.<br>
+<a href="https://github.com/h0ffmann/ww3-gpu/pull/439">Output checks and the benchmark chart</a>.</p>
+<p>With Codex assistance on the benchmark, output comparisons and figures.</p>
+  <br>
+  <hr>
+  <footer><a href="../../">hffmnn</a> · <a href="../../llms.txt">llms.txt</a></footer>
+</body>
+</html>
