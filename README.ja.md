@@ -126,7 +126,7 @@ cv:end -->
 
 最初の24時間メンバーで、RTX 4090上の常駐CUDAは **6.020秒**、i9-14900の32スレッドで動くNOAA OpenMPは **75.020秒** でした。CUDAは **12.46倍** 高速でした。5メンバー全体の比較と厳密な回帰テストは未完了です。
 
-[![NOAA OpenMPと常駐CUDAの24時間実行時間](https://raw.githubusercontent.com/h0ffmann/ww3-gpu/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/media/quarter-degree-24h-first-member-runtime.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
+[![NOAA Fortran、MetOcean 7.14、Kokkos OpenMP、常駐CUDAの24時間実行時間の比較](media/ww3-gpu-24h-benchmark.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
 
 [実行の詳細](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md) · [ww3-gpu is ready to shine!](posts/2026-12-06-ww3-gpu-is-ready-to-shine.md)
 

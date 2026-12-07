@@ -60,7 +60,7 @@ open2work mhoffmannfs [at] gmail (.com)
 
 On the first 24-hour member, resident CUDA ran in **6.020 s** on an RTX 4090 versus **75.020 s** for 32-thread NOAA OpenMP on an i9-14900, **12.46×** faster. The full five-member comparison and strict regtests are pending.
 
-[![24-hour NOAA OpenMP and resident CUDA runtime bars](https://raw.githubusercontent.com/h0ffmann/ww3-gpu/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/media/quarter-degree-24h-first-member-runtime.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
+[![24-hour runtime comparison for NOAA Fortran, MetOcean 7.14, Kokkos OpenMP, and resident CUDA](media/ww3-gpu-24h-benchmark.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
 
 [Run details](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md) · [ww3-gpu is ready to shine!](posts/2026-12-06-ww3-gpu-is-ready-to-shine.md)
 

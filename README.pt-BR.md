@@ -129,7 +129,7 @@ cv:end -->
 
 No primeiro membro de 24 horas, o CUDA residente levou **6,020 s** em uma RTX 4090, ante **75,020 s** do NOAA OpenMP com 32 threads em um i9-14900, uma aceleração de **12,46×**. A comparação dos cinco membros e os testes estritos de regressão estão pendentes.
 
-[![Tempos de 24 horas para NOAA OpenMP e CUDA residente](https://raw.githubusercontent.com/h0ffmann/ww3-gpu/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/media/quarter-degree-24h-first-member-runtime-pt.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
+[![Comparação dos tempos de 24 horas entre Fortran NOAA, MetOcean 7.14, Kokkos OpenMP e CUDA residente](media/ww3-gpu-24h-benchmark.png)](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md)
 
 [Detalhes da execução](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md) · [ww3-gpu is ready to shine!](posts/2026-12-06-ww3-gpu-is-ready-to-shine.md)
 
