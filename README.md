@@ -22,7 +22,7 @@
 **Staff Software Eng. / MLE** 32yo
 
 **Piabrota AI Studio (self-employed, since October 2026)**
-- [wave.piabrota.art](https://wave.piabrota.art): wave forecast in GPUs, [>6k views](https://zenodo.org/records/24130909) on Zenodo, [fresh](https://aixiv.online/abs/2611.01104) on aiXiv. C++ Acceleration completed for 300/1000 routines, 12x faster than original Fortran WW3 in ww3_shel.
+- [wave.piabrota.art](https://wave.piabrota.art): wave forecast in GPUs, [>6k views](https://zenodo.org/records/24130909) on Zenodo, [fresh](https://aixiv.online/abs/2611.01104) on aiXiv. C++ Acceleration completed for 300/1000 routines, 10x faster than original Fortran WW3 in ww3_shel, full GPU metrics on RTX 4090 soon.
 - [piabrota](https://piabrota.art): home
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
 - [metrics.piabrota.art](https://metrics.piabrota.art): homelab numbers - vcpu / ram
