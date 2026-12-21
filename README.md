@@ -17,7 +17,7 @@
 
 **read** [![Goodreads piabrota](https://img.shields.io/badge/goodreads-piabrota-7c3aed?labelColor=11120f)](https://www.goodreads.com/user/show/206337057-piabrota)
 
-**have fun** ![PADI diver: 5 courses](https://img.shields.io/badge/PADI%20diver-5%20courses-0B5FA5?labelColor=11120f) ![water marathons: 2](https://img.shields.io/badge/water%20marathons-2-0B5FA5?labelColor=11120f)
+**have fun** ![Scuba diver: 6 courses](https://img.shields.io/badge/PADI%20diver-5%20courses-0B5FA5?labelColor=11120f) ![water marathons: 2](https://img.shields.io/badge/water%20marathons-2-0B5FA5?labelColor=11120f)
 
 **Staff Software Eng. / MLE** 32yo
 
