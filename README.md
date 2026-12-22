@@ -18,10 +18,10 @@ I’m a staff software engineer and machine learning engineer based in Brazil. I
 <!-- cv:skip -->
 **Outside work**
 
-- **READ** [My Goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
-- **HEAR** [GREAT RESET on Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), a playlist by Leonardo AL aracyla.
-- **DIVE** 6 NAUI/PADI scuba diving courses.
-- **SWIM** 4 open-water marathons (2 Oceanman events and 2 VIN stages).
+- **read** [goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
+- **hear** [GREAT RESET on Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), feat @aracyla
+- **dive** 6 NAUI/PADI scuba diving courses.
+- **swim** 4 open-water marathons (2 Oceanman events and 2 VIN stages).
 <!-- cv:end -->
 
 **Piabrota AI Studio**
