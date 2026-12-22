@@ -57,7 +57,7 @@ I’m open to new roles. Contact me at `mhoffmannfs [at] gmail.com`.
 
 <!-- cv:skip -->
 <p align="center">
-  <img src="media/git-wrapped-h0ffmann-2026-bento-square.png" alt="2026 Git Wrapped for h0ffmann: 6,034 commits, a 58-day streak, and 55 stars" width="540">
+  <img src="media/git-wrapped-h0ffmann-2026-headline-wide.png" alt="2026 Git Wrapped for h0ffmann: 7,029 commits, a 58-day streak, and 56 stars" width="540">
 </p>
 <!-- cv:end -->
 
