@@ -103,6 +103,12 @@ cv:end -->
 **AWS 認定 4件**（Cloud Practitioner、Machine Learning Specialty、Machine Learning Engineer Associate、Data Engineer Associate）・**PADI 認定 3件**（Advanced Open Water Diver、Enriched Air Nitrox Diver、Rescue Diver）
 
 ## 🏊 その他
+
+<!-- cv:skip -->
+- **HEAR** [SpotifyでGREAT RESETを聴く](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg)。Leonardo AL aracyla のプレイリスト。
+- NAUI/PADIのスクーバダイビングコースを6つ修了。
+- オープンウォータースイミングのマラソン4大会（Oceanman 2大会、VIN 2ステージ）。
+<!-- cv:end -->
 <a href="https://strava.com/athletes/144282698" target="_blank"><img src="https://img.shields.io/badge/Strava-オープンウォータースイミング-FC4C02?style=for-the-badge&logo=strava&logoColor=white" alt="strava（オープンウォータースイミング）" /></a>
 
 <!-- cv:skip -->

@@ -1,36 +1,44 @@
+# Matheus Hoffmann
+
+I’m a staff software engineer and machine learning engineer based in Brazil. I build backend and data systems, put machine learning models into production, and work on open-source ocean forecasting. I run Piabrota AI Studio and contribute to marola-dev.
+
 <p align="center"><sub><a href="https://github.com/h0ffmann/h0ffmann/blob/main/llms.txt">llms.txt</a>: an index of my work for language models · CV: <a href="pdf/Matheus_Hoffmann_CV_2026-11.pdf">English (PDF)</a>, <a href="pdf/Matheus_Hoffmann_CV_2026-11.ja.pdf">日本語・簡易版 (PDF)</a></sub></p>
 
 <p align="center"><i>And what is good, Phaedrus,<br/>And what is not good—<br/>Need we ask anyone to tell us these things?</i></p>
 
 <p align="center"><sub>Robert M. Pirsig, <i>Zen and the Art of <del>Motorcycle</del> code Maintenance</i> (1974), the epigraph on its opening page</sub></p>
 
-**think**  <a href="https://github.com/marola-dev/marola/blob/main/PARTNERS.en.md"><img src="https://raw.githubusercontent.com/marola-dev/marola/a4c2af1b106a3ea50c3ae8783bcd91550f7d9377/docs/assets/sponsors/lnt-proud-partner.png" alt="marola-dev is a Leave No Trace Proud Partner" height="20"></a> [![piabrota AI author](https://img.shields.io/badge/piabrota-author-7c3aed?labelColor=11120f)](https://github.com/piabrota) [![marola author](https://img.shields.io/badge/marola--dev-author-7c3aed?labelColor=11120f)](https://github.com/marola-dev)  [![ww3-gpu author](https://img.shields.io/badge/ww3--gpu-author-7c3aed?labelColor=11120f)](https://github.com/h0ffmann/ww3-gpu) [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/h0ffmann/badge.svg)](https://hub.xerj.org/contributors/h0ffmann)
+**Open-source work and research**
 
-**write** 
-- c++ GPU acceleration / HPC [![aiXiv 2611.01104](https://img.shields.io/badge/aiXiv-2611.01104-7c3aed?labelColor=11120f)](https://aixiv.online/abs/2611.01104) - feat. Federal Univ. of Santa Catarina and [Ph.D](https://orcid.org/0000-0002-1686-4722) P.V. Guimaraes - 2x speedups on same CPU (OpenMP Kokkos vs Fortran), GPU 12.46x speedup @24h, 8.77x speedup @7d, 9.89x speedup @30d - Ocean Modeling publication in progress
-- math + DS + Lean4/Z3/Agda[![aiXiv 2611.01105](https://img.shields.io/badge/aiXiv-2611.01105-7c3aed?labelColor=11120f)](https://aixiv.online/abs/2611.01105) - decision algos, a/b tests generalization, pprint arXiv soon, [repo](https://github.com/h0ffmann/proof/tree/main/contextual-bandits)
-- open + clean + water science [![DOI marola](https://img.shields.io/badge/marola-10.5281%2Fzenodo.23224155-7c3aed?labelColor=11120f)](https://doi.org/10.5281/zenodo.23224155) - 6 BR authors in 2 countries
-- [no AI crap, pure HTML, wip](https://hffmnn.piabrota.art/)
+- [ww3-gpu](https://github.com/h0ffmann/ww3-gpu) ports routines from NOAA’s WAVEWATCH III ocean wave model from Fortran to C++ with Kokkos. On the first member of a 24-hour forecast benchmark, it ran in 6.020 s on an RTX 4090 versus 75.020 s for the 32-thread NOAA OpenMP build (12.46× faster). [Preprint](https://aixiv.online/abs/2611.01104)
+- [Contextual bandits](https://github.com/h0ffmann/proof/tree/main/contextual-bandits) explores decision algorithms that adapt to context, with experiments in Lean 4, Z3, and Agda. [Preprint](https://aixiv.online/abs/2611.01105)
+- [marola-dev](https://github.com/marola-dev) develops open-source tools for ocean and water science in Brazil. [Research record](https://doi.org/10.5281/zenodo.23224155)
+- [Personal website](https://hffmnn.piabrota.art/) and [XERJ Corpus Hub contributions](https://hub.xerj.org/contributors/h0ffmann).
 
+<!-- cv:skip -->
+**Outside work**
 
-**read** [![Goodreads piabrota](https://img.shields.io/badge/goodreads-piabrota-7c3aed?labelColor=11120f)](https://www.goodreads.com/user/show/206337057-piabrota)
+- **READ** [My Goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
+- **HEAR** [GREAT RESET on Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), a playlist by Leonardo AL aracyla.
+- **DIVE** 6 NAUI/PADI scuba diving courses.
+- **SWIM** 4 open-water marathons (2 Oceanman events and 2 VIN stages).
+<!-- cv:end -->
 
-**have fun** ![PADI/NAUI cert.: 6](https://img.shields.io/badge/PADI%20diver-5%20courses-0B5FA5?labelColor=11120f) ![water marathons (10km): 2](https://img.shields.io/badge/water%20marathons-2-0B5FA5?labelColor=11120f)
+**Piabrota AI Studio**
 
-**Staff Software Eng. / MLE** 32yo
-
-**Piabrota AI Studio (self-employed, since October 2026)**
-- [wave.piabrota.art](https://wave.piabrota.art): wave forecast in GPUs, [>8k views](https://zenodo.org/records/24130909) on Zenodo, [fresh](https://aixiv.online/abs/2611.01104) on aiXiv. C++ Acceleration completed for 300/1000 routines, 10x faster than original Fortran WW3 in ww3_shel.
-- [piabrota](https://piabrota.art): home
+I’ve run the studio independently since October 2026.
+- [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. The project has ported 300 of roughly 1,000 routines. [Zenodo record](https://zenodo.org/records/24130909)
+- [Studio homepage](https://piabrota.art)
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
 - [metrics.piabrota.art](https://metrics.piabrota.art): homelab numbers - vcpu / ram
 - [grid.piabrota.art](https://grid.piabrota.art): unstructured grids of the Brazilian coast - wind/temp now, swell later
-- [skills.piabrota.art](https://skills.piabrota.art): my skill collection - DYOR
-- [hermes.piabrota.art](https://skills.piabrota.art): Private Hermes Agent (FOSS) instance
+- [skills.piabrota.art](https://skills.piabrota.art): my collection of agent skills
+- `hermes.piabrota.art`: private Hermes Agent instance
 - [rig.piabrota.art](https://rig.piabrota.art): Private OpenRig (FOSS) instance
 - Partnerships or white-label requests: whitelabel [at] piabrota.art
 
 **Technical skills and background**
+
 - Software development: 10+ years. Mostly Scala for backend and data; Python for ML and Airflow.
 - 2015: LIOC, ocean instrumentation lab. FPGA signal processing in [LabVIEW](https://github.com/h0ffmann/legacy-CSUB) (low code) for Brazilian Navy underwater communication
 - 2016: Real-time GPS boat tracking over [2G](https://github.com/h0ffmann/boat-tracker), with mobile phone chips
@@ -44,7 +52,8 @@
 - \[UK\] 2025: ML/MLOps in [TV](https://www.itv.com), rearchitect audience timeseries forecasts for 4 channels, >100 models run by day, indirect contract w/ TXP/UK. SageMaker, MWAA, S3, MLflow, XGBoost and symbolic AI
 - \[UK\] 2026: I redesigned, with DS Lead, all 34 long-term models (2 channels × 17 demographics) as hierarchical heuristic rules. I took them to production on AWS. I resigned on early September 2026
 - \[BR\] 2026 ww3-gpu: 12.46x faster than NOAA WW3. Ocean models ported from Fortran to C++ Kokkos OpenMP & CUDA runtimes, 2x and 12x speedups.
-open2work mhoffmannfs [at] gmail (.com)
+
+I’m open to new roles. Contact me at `mhoffmannfs [at] gmail.com`.
 
 <!-- cv:skip -->
 <p align="center">
