@@ -30,7 +30,7 @@ I’ve run the studio independently since October 2026.
 - [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. The project has ported 300 of roughly 1,000 routines. [Zenodo record](https://zenodo.org/records/24130909)
 - [Studio homepage](https://piabrota.art)
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
-- [metrics.piabrota.art](https://metrics.piabrota.art): homelab numbers - vcpu / ram
+- [metrics.piabrota.art](https://metrics.piabrota.art): homelab (3) metrics
 - [grid.piabrota.art](https://grid.piabrota.art): unstructured grids of the Brazilian coast - wind/temp now, swell later
 - [skills.piabrota.art](https://skills.piabrota.art): collection of agent skills
 - `hermes.piabrota.art`: private Hermes Agent (FOSS) instance
