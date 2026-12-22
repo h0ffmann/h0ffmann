@@ -106,6 +106,12 @@ cv:end -->
 **certificado aws 4x** (Cloud Practitioner, Machine Learning Specialty, Machine Learning Engineer Associate, Data Engineer Associate) · **certificado padi 3x** (Advanced Open Water Diver, Enriched Air Nitrox Diver, Rescue Diver)
 
 ## 🏊 outros
+
+<!-- cv:skip -->
+- **HEAR** [GREAT RESET no Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), playlist de Leonardo AL aracyla.
+- 6 cursos de mergulho NAUI/PADI.
+- 4 maratonas aquáticas (2 provas Oceanman e 2 etapas do VIN).
+<!-- cv:end -->
 <a href="https://strava.com/athletes/144282698" target="_blank"><img src="https://img.shields.io/badge/Strava-natação_em_águas_abertas-FC4C02?style=for-the-badge&logo=strava&logoColor=white" alt="strava (natação em águas abertas)" /></a>
 
 <!-- cv:skip -->
