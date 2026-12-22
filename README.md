@@ -26,7 +26,6 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 
 **Piabrota AI Studio**
 
-I’ve run the studio independently since October 2026.
 - [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. The project has ported 300 of roughly 1,000 routines. [Zenodo record](https://zenodo.org/records/24130909)
 - [Studio homepage](https://piabrota.art)
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
