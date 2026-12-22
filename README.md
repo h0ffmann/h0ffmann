@@ -34,7 +34,7 @@ I’ve run the studio independently since October 2026.
 - [grid.piabrota.art](https://grid.piabrota.art): unstructured grids of the Brazilian coast - wind/temp now, swell later
 - [skills.piabrota.art](https://skills.piabrota.art): collection of agent skills
 - `hermes.piabrota.art`: private Hermes Agent (FOSS) instance
-- `rig.piabrota.art`): private OpenRig (FOSS) instance
+- `rig.piabrota.art`: private OpenRig (FOSS) instance
 - Partnerships or white-label requests: whitelabel [at] piabrota.art
 
 **Technical skills and background**
