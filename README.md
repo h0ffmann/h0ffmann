@@ -1,6 +1,6 @@
 # Matheus Hoffmann
 
-I’m a staff software engineer and machine learning engineer based in Brazil. I build backend and data systems, put machine learning models into production, and work on open-source ocean forecasting. I run Piabrota AI Studio and contribute to marola-dev.
+I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put machine learning models into production, and work on open-source ocean forecasting. I run Piabrota AI Studio and contribute to marola-dev.
 
 <p align="center"><sub><a href="https://github.com/h0ffmann/h0ffmann/blob/main/llms.txt">llms.txt</a>: an index of my work for language models · CV: <a href="pdf/Matheus_Hoffmann_CV_2026-11.pdf">English (PDF)</a>, <a href="pdf/Matheus_Hoffmann_CV_2026-11.ja.pdf">日本語・簡易版 (PDF)</a></sub></p>
 
