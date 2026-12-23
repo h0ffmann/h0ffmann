@@ -10,7 +10,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 
 **Open-source work and research**
 
-- [ww3-gpu](https://github.com/h0ffmann/ww3-gpu) ports routines from NOAA’s WAVEWATCH III ocean wave model from Fortran to C++ with Kokkos. On the first member of a 24-hour forecast benchmark, it ran in 6.020 s on an RTX 4090 versus 75.020 s for the 32-thread NOAA OpenMP build (18.68× faster). [Preprint](https://aixiv.online/abs/2611.01104)
+- [ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) accelerates WAVEWATCH III with Kokkos and CUDA. Three heavy global 0.25° trials with the full 50 × 36 spectrum gave **18.68× compute-only speedup** over MetOcean 7.14 at 32 threads: 98.772 s versus 1,845.114 s, excluding cooling. All six native wave-height outputs matched byte for byte. [Wall and compute timings](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/docs/media/global-heavy-times.png) · [Preprint](https://aixiv.online/abs/2611.01104)
 - [Contextual bandits](https://github.com/h0ffmann/proof/tree/main/contextual-bandits) explores decision algorithms that adapt to context, with experiments in Lean 4, Z3, and Agda. [Preprint](https://aixiv.online/abs/2611.01105)
 - [marola-dev](https://github.com/marola-dev) develops open-source tools for ocean and water science in Brazil. [Research record](https://doi.org/10.5281/zenodo.23224155)
 - [Personal website](https://hffmnn.piabrota.art/) and [XERJ Corpus Hub contributions](https://hub.xerj.org/contributors/h0ffmann).
@@ -26,7 +26,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 
 **Piabrota AI Studio**
 
-- [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. The project has ported 300 of roughly 1,000 routines. [Zenodo record](https://zenodo.org/records/24130909)
+- [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. Version 1.0.1 includes batch and XYP3 scheduling optimizations. It has 344 C++/Kokkos translations among 1,023 routines, with 91 connected to WW3. [Zenodo record](https://zenodo.org/records/24130909)
 - [Studio homepage](https://piabrota.art)
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
 - [metrics.piabrota.art](https://metrics.piabrota.art): homelab (3) metrics
@@ -50,7 +50,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 - \[US\] 2023 to 2024: fraud prevention on Databricks. L5 engineer and Subject Matter Expert of a loss forecasting product. I reported to the CFO. "Values VIP: Tenacious" award, [February 2024](https://www.linkedin.com/in/mhoffmannbr/overlay/Honor/296067482/treasury/?profileId=ACoAABRG_1kBEWvIwVR2h1bvBys5jFmEBGGv4rw)
 - \[UK\] 2025: ML/MLOps in [TV](https://www.itv.com), rearchitect audience timeseries forecasts for 4 channels, >100 models run by day, indirect contract w/ TXP/UK. SageMaker, MWAA, S3, MLflow, XGBoost and symbolic AI
 - \[UK\] 2026: I redesigned, with DS Lead, all 34 long-term models (2 channels × 17 demographics) as hierarchical heuristic rules. I took them to production on AWS. I resigned on early September 2026
-- \[BR\] 2026 ww3-gpu: 12.46x faster than NOAA WW3. Ocean models ported from Fortran to C++ Kokkos OpenMP & CUDA runtimes, 2x and 12x speedups.
+- \[BR\] 2026 ww3-gpu: 1.0.1: 18.68× compute-only speedup over MetOcean 7.14 at 32 threads on the heavy global benchmark.
 
 I’m open to new roles. Contact me at `mhoffmannfs [at] gmail.com`.
 
