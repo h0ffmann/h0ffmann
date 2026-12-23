@@ -1,6 +1,6 @@
 # Matheus Hoffmann
 
-I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put machine learning models into production, and work on open-source ocean forecasting. I run Piabrota AI Studio and contribute to marola-dev.
+I’m a staff software and machine learning engineer based in Brazil. I build backend and data systems, put machine learning models into production, and work on open-source ocean forecasting. I run Piabrota AI Studio and contribute to marola-dev.
 
 <p align="center"><sub><a href="https://github.com/h0ffmann/h0ffmann/blob/main/llms.txt">llms.txt</a>: an index of my work for language models · CV: <a href="pdf/Matheus_Hoffmann_CV_2026-11.pdf">English (PDF)</a>, <a href="pdf/Matheus_Hoffmann_CV_2026-11.ja.pdf">日本語・簡易版 (PDF)</a></sub></p>
 
@@ -10,7 +10,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 
 **Open-source work and research**
 
-- [ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) accelerates WAVEWATCH III with Kokkos and CUDA. Three heavy global 0.25° trials with the full 50 × 36 spectrum gave **18.68× compute-only speedup** over MetOcean 7.14 at 32 threads: 98.772 s versus 1,845.114 s, excluding cooling. All six native wave-height outputs matched byte for byte. [Wall and compute timings](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/docs/media/global-heavy-times.png) · [Preprint](https://aixiv.online/abs/2611.01104)
+- [ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) makes the WAVEWATCH III ocean wave model faster on CPUs and NVIDIA GPUs. In three global benchmark runs, the optimized GPU version was **18.68× faster** than MetOcean 7.14 using 32 CPU threads, excluding cooling pauses. All six wave-height outputs matched byte for byte. [Benchmark details](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/docs/WW3_FULL_MODEL_TIMING_202612.md) · [Preprint](https://aixiv.online/abs/2611.01104)
 - [Contextual bandits](https://github.com/h0ffmann/proof/tree/main/contextual-bandits) explores decision algorithms that adapt to context, with experiments in Lean 4, Z3, and Agda. [Preprint](https://aixiv.online/abs/2611.01105)
 - [marola-dev](https://github.com/marola-dev) develops open-source tools for ocean and water science in Brazil. [Research record](https://doi.org/10.5281/zenodo.23224155)
 - [Personal website](https://hffmnn.piabrota.art/) and [XERJ Corpus Hub contributions](https://hub.xerj.org/contributors/h0ffmann).
@@ -18,15 +18,14 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 <!-- cv:skip -->
 **Outside work**
 
-- **read** [goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
-- **hear** [GREAT RESET on Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), feat @aracyla
-- **dive** 6 NAUI/PADI scuba diving courses.
-- **swim** 4 open-water marathons (2 Oceanman events and 2 VIN stages).
+- **Reading:** [goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
+- **Diving:** six NAUI/PADI scuba diving courses.
+- **Swimming:** four open-water marathons, including Oceanman and VIN events.
 <!-- cv:end -->
 
 **Piabrota AI Studio**
 
-- [Wave forecasts](https://wave.piabrota.art) powered by ww3-gpu. Version 1.0.1 includes batch and XYP3 scheduling optimizations. It has 344 C++/Kokkos translations among 1,023 routines, with 91 connected to WW3. [Zenodo record](https://zenodo.org/records/24130909)
+- [Wave modeling research](https://wave.piabrota.art): ww3-gpu documentation, reproducible benchmarks and Python examples. Explore coastal forecasts on [Marola](https://marola.dev/).
 - [Studio homepage](https://piabrota.art)
 - [room.piabrota.art](https://room.piabrota.art): PC only, a 3D room - three.js, 3d model, ambience. [idea](https://felixrieseberg.com)
 - [metrics.piabrota.art](https://metrics.piabrota.art): homelab (3) metrics
@@ -50,7 +49,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 - \[US\] 2023 to 2024: fraud prevention on Databricks. L5 engineer and Subject Matter Expert of a loss forecasting product. I reported to the CFO. "Values VIP: Tenacious" award, [February 2024](https://www.linkedin.com/in/mhoffmannbr/overlay/Honor/296067482/treasury/?profileId=ACoAABRG_1kBEWvIwVR2h1bvBys5jFmEBGGv4rw)
 - \[UK\] 2025: ML/MLOps in [TV](https://www.itv.com), rearchitect audience timeseries forecasts for 4 channels, >100 models run by day, indirect contract w/ TXP/UK. SageMaker, MWAA, S3, MLflow, XGBoost and symbolic AI
 - \[UK\] 2026: I redesigned, with DS Lead, all 34 long-term models (2 channels × 17 demographics) as hierarchical heuristic rules. I took them to production on AWS. I resigned on early September 2026
-- \[BR\] 2026 ww3-gpu: 1.0.1: 18.68× compute-only speedup over MetOcean 7.14 at 32 threads on the heavy global benchmark.
+- \[BR\] 2026: ocean wave modeling and GPU acceleration through ww3-gpu, described above.
 
 I’m open to new roles. Contact me at `mhoffmannfs [at] gmail.com`.
 

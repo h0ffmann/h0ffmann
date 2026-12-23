@@ -108,7 +108,6 @@ cv:end -->
 ## 🏊 outros
 
 <!-- cv:skip -->
-- **HEAR** [GREAT RESET no Spotify](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg), playlist de Leonardo AL aracyla.
 - 6 cursos de mergulho NAUI/PADI.
 - 4 maratonas aquáticas (2 provas Oceanman e 2 etapas do VIN).
 <!-- cv:end -->

@@ -105,7 +105,6 @@ cv:end -->
 ## 🏊 その他
 
 <!-- cv:skip -->
-- **HEAR** [SpotifyでGREAT RESETを聴く](https://open.spotify.com/playlist/2hsuqvhCouatM8DtmKKl7U?si=YvcpoXApQv-t0BuEm2iLDg)。Leonardo AL aracyla のプレイリスト。
 - NAUI/PADIのスクーバダイビングコースを6つ修了。
 - オープンウォータースイミングのマラソン4大会（Oceanman 2大会、VIN 2ステージ）。
 <!-- cv:end -->
