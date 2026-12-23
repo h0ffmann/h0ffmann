@@ -10,7 +10,7 @@ I’m a staff SWE and MLE based in Brazil. I build backend and data systems, put
 
 **Open-source work and research**
 
-- [ww3-gpu](https://github.com/h0ffmann/ww3-gpu) ports routines from NOAA’s WAVEWATCH III ocean wave model from Fortran to C++ with Kokkos. On the first member of a 24-hour forecast benchmark, it ran in 6.020 s on an RTX 4090 versus 75.020 s for the 32-thread NOAA OpenMP build (18.68× faster). [Preprint](https://aixiv.online/abs/2611.01104)
+- [ww3-gpu](https://github.com/h0ffmann/ww3-gpu) ports routines from NOAA’s (National Oceanic and Atmospheric Administration/US) WAVEWATCH III ocean wave model from Fortran to C++ with Kokkos. On the first member of a 24-hour forecast benchmark, it ran in 6.020 s on an RTX 4090 versus 75.020 s for the 32-thread NOAA OpenMP build (18.68× faster). [Preprint](https://aixiv.online/abs/2611.01104)
 - [Contextual bandits](https://github.com/h0ffmann/proof/tree/main/contextual-bandits) explores decision algorithms that adapt to context, with experiments in Lean 4, Z3, and Agda. [Preprint](https://aixiv.online/abs/2611.01105)
 - [marola-dev](https://github.com/marola-dev) develops open-source tools for ocean and water science in Brazil. [Research record](https://doi.org/10.5281/zenodo.23224155)
 - [Personal website](https://hffmnn.piabrota.art/) and [XERJ Corpus Hub contributions](https://hub.xerj.org/contributors/h0ffmann).
