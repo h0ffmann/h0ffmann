@@ -10,7 +10,7 @@ I’m a staff software and machine learning engineer based in Brazil. I build ba
 
 **Open-source work and research**
 
-- [ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) makes the WAVEWATCH III ocean wave model faster on CPUs and NVIDIA GPUs. In three global benchmark runs, the optimized GPU version was **18.68× faster** than MetOcean 7.14 using 32 CPU threads, excluding cooling pauses. All six wave-height outputs matched byte for byte. [Benchmark details](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/docs/WW3_FULL_MODEL_TIMING_202612.md) · [Preprint](https://aixiv.online/abs/2611.01104)
+- [ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) makes NOAA’s WAVEWATCH III ocean wave model faster on CPUs and NVIDIA GPUs. In three global benchmark runs, the optimized GPU version was **18.68× faster** than MetOcean 7.14 using 32 CPU threads, excluding cooling pauses. All six wave-height outputs matched byte for byte. [Benchmark details](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/docs/WW3_FULL_MODEL_TIMING_202612.md) · [Preprint](https://aixiv.online/abs/2611.01104)
 - [Contextual bandits](https://github.com/h0ffmann/proof/tree/main/contextual-bandits) explores decision algorithms that adapt to context, with experiments in Lean 4, Z3, and Agda. [Preprint](https://aixiv.online/abs/2611.01105)
 - [marola-dev](https://github.com/marola-dev) develops open-source tools for ocean and water science in Brazil. [Research record](https://doi.org/10.5281/zenodo.23224155)
 - [Personal website](https://hffmnn.piabrota.art/) and [XERJ Corpus Hub contributions](https://hub.xerj.org/contributors/h0ffmann).
