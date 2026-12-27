@@ -19,7 +19,7 @@ I’m a staff software and machine learning engineer based in Brazil. I build ba
 **Outside work**
 
 - **Reading:** [goodreads profile](https://www.goodreads.com/user/show/206337057-piabrota)
-- **Diving:** six NAUI/PADI scuba diving courses.
+- **Diving:** five NAUI/PADI scuba diving courses.
 - **Swimming:** four open-water marathons, including Oceanman and VIN events.
 <!-- cv:end -->
 
