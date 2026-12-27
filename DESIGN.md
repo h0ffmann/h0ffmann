@@ -10,7 +10,7 @@ for this profile and are not a kit for another one.
 ## The site since 13 November 2026
 
 The owner, 13 November 2026: the page of hayyoth.org, "just dark screen and white letters",
-with a pixel avatar top left; "no more gleam or js". The site is `www/`: black ground (`#000`),
+with the GitHub avatar top left (updated 27 December 2026); "no more gleam or js". The site is `www/`: black ground (`#000`),
 white text and links, a 650 px column, a centred header, a serif face, white rules, the
 locale switch in the foot. It wins over every section below for the site; the sections below
 still hold for the CV, the README's pictures and the `topic` column of the data.

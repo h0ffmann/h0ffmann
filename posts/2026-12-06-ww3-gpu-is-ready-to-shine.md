@@ -1,26 +1,22 @@
 ---
-title: "ww3-gpu is ready to shine!"
-date: 2026-12-06
+slug: ww3-gpu-1-0-1-release
+title: "ww3-gpu 1.0.1 release"
+date: 2026-12-23
 tags: [waves, benchmarks, cuda, open-science]
-status: ready
 ---
 
-I’m sharing the first 24-hour result from ww3-gpu, my WAVEWATCH III project
-with advice from Pedro Veras Guimarães, PhD. The project uses Kokkos to run
-parts of the wave model on a graphics processor. We check the saved model
-outputs against Fortran as the port grows.
+[ww3-gpu 1.0.1](https://github.com/h0ffmann/ww3-gpu/releases/tag/v1.0.1) is out. On large grids, the GPU can now split the work of averaging wave data across rows. The order of the Fortran calculations stays the same.
 
-On the first wind member, resident CUDA took **6.020 seconds** on an RTX
-4090. NOAA Fortran took **75.020 seconds** with 32 OpenMP threads on an
-Intel Core i9-14900. That is a **12.46× speedup**, using the median of three
-runs for each build. The forecast used a 241 × 41 grid at 0.25° and constant
-wind at 8 m/s.
-[Run details and raw timings](https://github.com/h0ffmann/ww3-gpu/blob/985c1f7b4af288435d572233dbf88c4ba5f43ac8/docs/log/2026-12-06-quarter-degree-24h-cuda-spot.md).
+## What’s done
 
-The CUDA and Kokkos OpenMP files matched byte for byte. NOAA and Kokkos
-also agreed in every common numeric field. Their NetCDF headers recorded
-different build switches. The full five-member comparison and strict
-regression matrix are still pending.
-[Output checks and the benchmark chart](https://github.com/h0ffmann/ww3-gpu/pull/439).
+I ran the global model for one simulated hour on a 0.25° grid. I ran each version three times. All six files for significant wave height matched byte for byte.
 
-With Codex assistance on the benchmark, output comparisons and figures.
+The median time was 98.772 seconds on one RTX 4090 and 1,845.114 seconds on 32 CPU threads. That’s an 18.68× speedup after excluding cooling pauses. [See the measurements](https://github.com/h0ffmann/ww3-gpu/blob/v1.0.1/notebooks/profiling/global-heavy.tsv).
+
+## What’s next
+
+The next step is to run the full WAVEWATCH III regression suite. The global test checked one output for one forcing cycle. It leaves other outputs and test cases to verify.
+
+---
+
+[marola](https://doi.org/10.5281/zenodo.23224155) · [ww3-gpu](https://doi.org/10.5281/zenodo.23221351) · [picasso](https://doi.org/10.5281/zenodo.23311208) · [Closed Source](https://doi.org/10.5281/zenodo.23333656) · [marola-bench](https://doi.org/10.5281/zenodo.23352633) · [Nashkell](https://doi.org/10.5281/zenodo.23356739)
