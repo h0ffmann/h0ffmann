@@ -1,0 +1,43 @@
+@page { size: A4; margin: 0 }
+@font-face { font-family: LM; src: local("LMSans10-Regular") }
+@font-face { font-family: LM; font-weight: bold; src: local("LMSans10-Bold") }
+@font-face { font-family: LM; font-style: italic; src: local("LMSans10-Oblique") }
+* { margin: 0; padding: 0; box-sizing: border-box }
+body { font: 9.96pt/11.955pt LM; --blue: #3873b3; --left: 50.6pt; --right: 39pt; --indent: 61.51pt }
+section { width: 210mm; position: relative; height: 841pt; break-after: page }
+section:last-child { break-after: auto }
+h1,h2,h3,p,li,footer { position: absolute; left: var(--left); right: var(--right); top: calc(var(--y) - .85em); font-size: inherit }
+.line { display: block; white-space: nowrap; transform-origin: left center }
+.line > span { display: inline-block }
+.right { position: absolute; right: 0 }
+h1,h2 { font-kerning: none; color: var(--blue); line-height: 1 }
+h1 { font-size: 33.87pt; text-align: center; right: var(--left) }
+h2 { font-size: 14.3pt; border-bottom: .4pt solid; padding-bottom: 1.6pt; right: var(--left) }
+.contact { color: #737373; font-size: 10.9pt; text-align: center; right: var(--left) }
+.icon { display: inline-block; width: 10pt; height: 10pt; vertical-align: -1pt }
+.icon svg { width: 100%; height: 100% }
+a { text-decoration: none; color: blue }
+ul { list-style: none }
+h3,li,h3 + p { left: var(--indent) }
+li::before, h3::before { content: ""; width: 4.9pt; height: 4.9pt; border: .55pt solid var(--blue); border-radius: 50%; position: absolute; left: -11pt; top: 3.5pt }
+h3::before { top: 9pt }
+li.dash { left: 72.42pt }
+li.dash::before { border: none; background: var(--blue); height: .8pt; width: 3.7pt; left: -9pt; top: 6pt; border-radius: 0 }
+.diving { font-size: 9pt }
+footer { color: #7f807f; font-size: 7.97pt }
+aside { position: absolute; top: 776pt; right: 50pt; font-size: 10.9pt; color: #737373 }
+:lang(ja) body { font: 10pt/15.45pt "Noto Sans CJK JP"; --blue: #1f4e9e; color: #222; --left: 51pt; --right: 51pt; --indent: 64.5pt }
+:lang(ja) :is(h3,p,li,footer) { top: calc(var(--y) - 1.15em) }
+:lang(ja) h1 { text-align: left; font-size: 22pt }
+small { color: #555; font-size: 13pt }
+:lang(ja) h2 { font-size: 12pt; padding-bottom: 3pt; border-width: .75pt }
+:lang(ja) .contact { text-align: left; color: #555; font-size: 10pt }
+:lang(ja) a { color: var(--blue) }
+:lang(ja) h3 { left: var(--left); font-weight: normal; color: #555 }
+:lang(ja) .right { left: 120.88pt; right: auto; color: #222 }
+:lang(ja) h3::before { display: none }
+:lang(ja) section:first-child li { left: 185.38pt }
+:lang(ja) li::before { border: none; background: #222; width: 3.75pt; height: 3.75pt; left: -12.75pt; top: 5.5pt }
+:lang(ja) li .right { left: 0 }
+.planned { display: inline-block; width: 134.38pt; margin-left: -134.38pt; color: #555 }
+:lang(ja) footer { font-size: 7.5pt; color: #888 }

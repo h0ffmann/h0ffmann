@@ -11,6 +11,7 @@ The map of the slip box. Every note is linked here. [`NOTES.md`](../NOTES.md) ha
 
 ## The look
 
+- [[202612271551-reading-order]]: reading order belongs in the source (permanent, verified)
 - [[202610132300-four-lights]]: four lights (permanent, verified)
 - [[202610132304-a-logo-is-never-a-file-here]]: a logo is never a file here (permanent, verified)
 

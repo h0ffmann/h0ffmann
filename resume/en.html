@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Matheus Hoffmann - CV</title>
+<link rel="stylesheet" href="print.css">
+<body>
+<section aria-label="Page 1">
+<h1 style="--y:81.1pt">
+  <span class="line"><span>Matheus Hoffmann</span></span>
+</h1>
+<p style="--y:94.7pt" class="contact">
+  <span class="line"><span>Florianópolis, Santa Catarina, Brazil</span></span>
+</p>
+<p style="--y:108.2pt" class="contact">
+  <span class="line"><span><span class="icon phone" aria-hidden="true"></span> <a href="tel:+5521981830689">+55 21 981830689</a> <span aria-hidden="true">•</span> <span class="icon email" aria-hidden="true"></span> <a href="mailto:mhoffmannfs@gmail.com">mhoffmannfs@gmail.com</a> <span aria-hidden="true">•</span> <span class="icon globe" aria-hidden="true"></span> <a href="https://room.piabrota.art">room.piabrota.art</a></span></span>
+</p>
+<p style="--y:121.8pt" class="contact">
+  <span class="line"><span><span class="icon linkedin" aria-hidden="true"></span> <a href="https://www.linkedin.com/in/mhoffmannbr/">linkedin.com/in/mhoffmannbr</a> <span aria-hidden="true">•</span> <span class="icon github" aria-hidden="true"></span> <a href="https://github.com/h0ffmann">github.com/h0ffmann</a> <span aria-hidden="true">•</span> <span class="icon orcid" aria-hidden="true"></span> <a href="https://orcid.org/0009-0009-1056-7661">orcid.org/0009-0009-1056-7661</a></span></span>
+</p>
+<h2 style="--y:155.8pt">
+  <span class="line"><span>Summary</span></span>
+</h2>
+<p style="--y:177.6pt">
+  <span class="line"><span>Senior ML engineer. I have worked on forecasting systems in production since 2017: churn prediction, fraud and loss</span></span>
+  <span class="line"><span>forecasting, TV audience forecasting, and now ocean wave forecasting, where I make the WAVEWATCH III® model run</span></span>
+  <span class="line"><span>on GPUs. I have worked in international teams since 2014, first on the broadcast operations of the FIFA World Cup 2014</span></span>
+  <span class="line"><span>and the Rio 2016 Olympics, and since 2020 remotely for companies in the UK and the US. I like to own a system end to</span></span>
+  <span class="line"><span>end, from the raw data to the forecast that other teams use.</span></span>
+</p>
+<h2 style="--y:248.5pt">
+  <span class="line"><span>Experience</span></span>
+</h2>
+<h3 style="--y:268.8pt">
+  <span class="line"><span>LabECO – Federal University of Santa Catarina</span> <span class="right">Florianópolis, Brazil</span></span>
+</h3>
+<p style="--y:280.8pt">
+  <span class="line"><span><i>Wave Modeling Researcher</i></span> <span class="right"><i>Sep 2026 – Jan 2027 (planned)</i></span></span>
+</p>
+<ul>
+<li style="--y:294.7pt" class="dash">
+  <span class="line"><span>Brazil’s National Ocean Observation and Monitoring Network (<a href="https://renomo.org.br/home">ReNOMO</a>) uses our software for in-house</span></span>
+  <span class="line"><span>weather forecasts. We translated 344 of 1,023 WAVEWATCH III routines from Fortran to C++ for CPUs,</span></span>
+  <span class="line"><span>RTX 4090 and H100 GPUs. Separate tests against MetOcean 7.14 showed a 2.35× speedup on CPU and 18.68×</span></span>
+  <span class="line"><span>on the RTX 4090. Wave heights matched the Fortran output bit for bit. <a href="https://github.com/h0ffmann/ww3-gpu">GitHub</a> | <a href="https://aixiv.online/abs/2611.01104">aiXiv</a></span></span>
+  <span class="line"><span>Publication of the ocean model is planned for January 2027.</span></span>
+</li>
+</ul>
+<h3 style="--y:359.85pt">
+  <span class="line"><span>TXP/ITV</span> <span class="right">London, UK (remote)</span></span>
+</h3>
+<p style="--y:371.85pt">
+  <span class="line"><span><i>Senior ML/MLOps Engineer</i></span> <span class="right"><i>Jul 2025 – Aug 2026</i></span></span>
+</p>
+<ul>
+<li style="--y:385.75pt" class="dash">
+  <span class="line"><span>Re-architected a single-channel audience forecast into a multi-channel, multi-model ML platform (ITV, ITV2, ITV3,</span></span>
+  <span class="line"><span>ITV Quiz) with short, medium and long-term forecasting horizons.</span></span>
+</li>
+<li style="--y:409.65pt" class="dash">
+  <span class="line"><span>Owned the pipeline that runs 100+ models a day: data from internal APIs, via AWS Lambda, to Amazon S3; AWS</span></span>
+  <span class="line"><span>Glue for ETL, Amazon SageMaker for training, MLflow for tracking, Airflow (MWAA) for pipeline orchestration;</span></span>
+  <span class="line"><span>forecasts served to other teams from Amazon DynamoDB.</span></span>
+</li>
+</ul>
+<h3 style="--y:450.45pt">
+  <span class="line"><span>Signifyd</span> <span class="right">San Jose, CA, USA (remote)</span></span>
+</h3>
+<p style="--y:462.45pt">
+  <span class="line"><span><i>Senior ML Engineer II (L5)</i></span> <span class="right"><i>Jun 2022 – Nov 2024</i></span></span>
+</p>
+<ul>
+<li style="--y:476.35pt" class="dash">
+  <span class="line"><span>Cut loss-forecast experiment time by 93% (16 hours to 1 hour) by rewriting the simulation and moving it from pandas</span></span>
+  <span class="line"><span>to PySpark. Later promoted to Subject Matter Expert (SME).</span></span>
+</li>
+<li style="--y:500.35pt" class="dash">
+  <span class="line"><span>Built anomaly detection on Databricks that identified organized fraud attacks, with the Airflow, dbt and Spark pipelines</span></span>
+  <span class="line"><span>that feed it (Delta Lake, MLflow, PySpark MLlib).</span></span>
+</li>
+<li style="--y:524.25pt" class="dash">
+  <span class="line"><span>At Legiti, before its acquisition by Signifyd, cut the time and cost of batch feature computation by 77% by moving it</span></span>
+  <span class="line"><span>from PostgreSQL to PySpark on Databricks, and helped build the fraud feature store (Delta Lake offline, Redis online).</span></span>
+</li>
+</ul>
+<h3 style="--y:553.56pt">
+  <span class="line"><span>Elemeno AI</span> <span class="right">San Francisco, CA, USA (remote)</span></span>
+</h3>
+<p style="--y:565.46pt">
+  <span class="line"><span><i>Lead MLOps Engineer</i></span> <span class="right"><i>Jun 2021 – Jul 2022</i></span></span>
+</p>
+<ul>
+<li style="--y:579.46pt" class="dash">
+  <span class="line"><span>Built an open-source MLOps platform on GKE for the retailer Americanas that took models from notebook to</span></span>
+  <span class="line"><span>production: JupyterHub, Kubeflow Pipelines, Katib for tuning and KServe for containerized model serving, deployed</span></span>
+  <span class="line"><span>with Terraform, Helm and ArgoCD.</span></span>
+</li>
+<li style="--y:615.25pt" class="dash">
+  <span class="line"><span>Customized JupyterHub, Elyra and MLflow so data scientists could run experiments on their own, and open-sourced</span></span>
+  <span class="line"><span>the work with its documentation as three repositories at<a href="https://github.com/elemeno-ai"> github.com/elemeno-ai</a>.</span></span>
+</li>
+</ul>
+<h3 style="--y:644.56pt">
+  <span class="line"><span>Broad</span> <span class="right">London, UK (remote)</span></span>
+</h3>
+<p style="--y:656.56pt">
+  <span class="line"><span><i>Senior Software Engineer</i></span> <span class="right"><i>Nov 2020 – Jun 2021</i></span></span>
+</p>
+<ul>
+<li style="--y:670.46pt" class="dash">
+  <span class="line"><span>Helped take a Y Combinator fintech to its first closed beta, on the Flutter app and the Scala/ZIO backend: event</span></span>
+  <span class="line"><span>sourcing on Kafka, plus the BIN sponsorship and FX integrations.</span></span>
+</li>
+</ul>
+<h3 style="--y:699.36pt">
+  <span class="line"><span>iU Pay / Guiabolso</span> <span class="right">Rio de Janeiro and São Paulo, Brazil</span></span>
+</h3>
+<p style="--y:711.25pt">
+  <span class="line"><span><i>Software Engineer</i></span> <span class="right"><i>May 2019 – Nov 2020</i></span></span>
+</p>
+<ul>
+<li style="--y:725.25pt" class="dash">
+  <span class="line"><span>Core contributor to Brazil’s first instant cross-bank transaction engine, 8 months before Pix: Scala, Akka, Kafka event</span></span>
+  <span class="line"><span>sourcing, Cassandra.</span></span>
+</li>
+</ul>
+<aside aria-hidden="true"><i>1/<a href="#page2">2</a></i></aside>
+</section>
+<section aria-label="Page 2" id="page2">
+<h3 style="--y:65.6pt">
+  <span class="line"><span>Stone</span> <span class="right">Rio de Janeiro, Brazil</span></span>
+</h3>
+<p style="--y:77.6pt">
+  <span class="line"><span><i>Software Engineer</i></span> <span class="right"><i>Oct 2017 – Apr 2019</i></span></span>
+</p>
+<ul>
+<li style="--y:91.5pt" class="dash">
+  <span class="line"><span>Cut the logistics cost of changing the mobile carrier of point-of-sale (credit card) machines by 35%, with a</span></span>
+  <span class="line"><span>recommendation model based on the signal quality of existing sellers and on proximity.</span></span>
+</li>
+<li style="--y:115.4pt" class="dash">
+  <span class="line"><span>Migrated a churn prediction model from Bayesian networks to XGBoost on Spark, and built REST APIs and streaming</span></span>
+  <span class="line"><span>services with Akka, deployed on Kubernetes.</span></span>
+</li>
+</ul>
+<h3 style="--y:144.3pt">
+  <span class="line"><span>LIOC – Ocean Instrumentation Lab, UFRJ</span> <span class="right">Rio de Janeiro, Brazil</span></span>
+</h3>
+<p style="--y:156.2pt">
+  <span class="line"><span><i>Scientific Researcher Student</i></span> <span class="right"><i>Sep 2015 – Oct 2017</i></span></span>
+</p>
+<ul>
+<li style="--y:170.2pt" class="dash">
+  <span class="line"><span>FPGA signal processing in LabVIEW (NI cRIO-9068) for a Brazilian Navy underwater communication program, and</span></span>
+  <span class="line"><span>real-time GPS tracking of boats on the TI MSP430, sending positions over 2G with mobile phone modules, with</span></span>
+  <span class="line"><span>Python/PHP and MySQL.</span></span>
+</li>
+</ul>
+<h2 style="--y:221.4pt">
+  <span class="line"><span>Technical Projects and Open Source</span></span>
+</h2>
+<ul>
+<li style="--y:242.4pt">
+  <span class="line"><span><b>marola</b> – Open-source nonprofit platform that ranks beaches by hour across six regions of Brazil. It combines official</span></span>
+  <span class="line"><span>water quality reports with wave, wind, tide and water temperature forecasts. It also maps trails and CEMADEN</span></span>
+  <span class="line"><span>disaster alerts and accepts marine research submissions. <a href="https://marola.dev">marola.dev</a>, <a href="https://github.com/marola-dev">github.com/marola-dev</a>.</span></span>
+</li>
+<li style="--y:278.2pt">
+  <span class="line"><span><b>marola-ml</b> – Mistral 5 Nano Preview (95B, MXFP4) language model for oceanography education.</span></span>
+  <span class="line"><span><a href="https://github.com/marola-dev/marola-ml">github.com/marola-dev/marola-ml</a> · <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Hugging Face</a></span></span>
+</li>
+<li style="--y:302.1pt">
+  <span class="line"><span><b>NixOS</b> – All infrastructure for two machines hosted on Hostinger, including deployments for marola and piabrota.</span></span>
+  <span class="line"><span><a href="https://github.com/piabrota/nix-os">github.com/piabrota/nix-os</a></span></span>
+</li>
+<li style="--y:326.0pt">
+  <span class="line"><span><b>gramatico</b> – Rust plugin that rewrites technical text in Brazilian Portuguese at different levels of rigor (v0.4.1,</span></span>
+  <span class="line"><span>preprint on Zenodo). <a href="https://github.com/piabrota/gramatico">github.com/piabrota/gramatico</a></span></span>
+</li>
+<li style="--y:349.9pt">
+  <span class="line"><span><b>room</b> – Interactive 3D personal site built with Three.js and Vite. <a href="https://github.com/piabrota/room">github.com/piabrota/room</a></span></span>
+</li>
+<li style="--y:361.9pt">
+  <span class="line"><span><b>rax</b> – Rust port of Google AX, an orchestrator for AI agent tasks on Kubernetes. <a href="https://github.com/piabrota/rax">github.com/piabrota/rax</a></span></span>
+</li>
+</ul>
+<h2 style="--y:398.64pt">
+  <span class="line"><span>Skills</span></span>
+</h2>
+<ul>
+<li style="--y:419.64pt">
+  <span class="line"><span><b>Machine learning</b>: time-series forecasting, anomaly detection, XGBoost, LightGBM, PySpark MLlib;</span></span>
+  <span class="line"><span>LLM fine-tuning (QLoRA SFT, DPO), RAG, DSPy, local inference with Ollama and Ollaya</span></span>
+</li>
+<li style="--y:443.55pt">
+  <span class="line"><span><b>ML model lifecycle</b>: model evaluation, model registry, promotion to production, deployment and updates</span></span>
+</li>
+<li style="--y:455.5pt">
+  <span class="line"><span><b>Serving and MLOps</b>: KServe, Kubeflow (Pipelines, Katib), Amazon SageMaker, MLflow, online and offline feature</span></span>
+  <span class="line"><span>stores, Delta Lake, Apache Airflow, Databricks, Spark, dbt, AWS Glue, Amazon EMR</span></span>
+</li>
+<li style="--y:479.4pt">
+  <span class="line"><span><b>Infrastructure and CI/CD</b>: AWS (EC2, S3), Docker, Kubernetes (EKS, GKE), Terraform, Helm, Argo CD,</span></span>
+  <span class="line"><span>Nix flakes, GitHub Actions, GitLab CI</span></span>
+</li>
+<li style="--y:503.3pt">
+  <span class="line"><span><b>Languages</b>: Python, Scala, C++, Fortran, TypeScript, SQL</span></span>
+</li>
+<li style="--y:515.3pt">
+  <span class="line"><span><b>Databases and messaging</b>: PostgreSQL, Cassandra, Redis, DynamoDB, Redshift, Kafka, RabbitMQ, Kinesis</span></span>
+</li>
+<li style="--y:527.2pt">
+  <span class="line"><span><b>GPU, HPC and agentic coding</b>: CUDA, Kokkos, OpenMP, OpenCode, OpenRouter, hooks, subagents, skills, MCP</span></span>
+</li>
+</ul>
+<h2 style="--y:551.7pt">
+  <span class="line"><span>Education</span></span>
+</h2>
+<h3 style="--y:570.1pt">
+  <span class="line"><span>Federal University of Rio de Janeiro (UFRJ)</span> <span class="right">Rio de Janeiro, Brazil</span></span>
+</h3>
+<p style="--y:582.1pt">
+  <span class="line"><span><i>Engineering Degree, Electronics and Computer Engineering</i></span> <span class="right"><i>2013 – 2020</i></span></span>
+</p>
+<h3 style="--y:600.5pt">
+  <span class="line"><span>Federal Center of Technological Education CEFET/RJ</span> <span class="right">Rio de Janeiro, Brazil</span></span>
+</h3>
+<p style="--y:612.5pt">
+  <span class="line"><span><i>Electronics Technician</i></span> <span class="right"><i>2010 – 2012</i></span></span>
+</p>
+<h2 style="--y:638.2pt">
+  <span class="line"><span>Certifications, Languages and Awards</span></span>
+</h2>
+<ul>
+<li style="--y:659.2pt">
+  <span class="line"><span><b>AWS (4x)</b>: Machine Learning – Specialty; Machine Learning Engineer – Associate; Data Engineer – Associate; Cloud</span></span>
+  <span class="line"><span>Practitioner.</span></span>
+</li>
+<li style="--y:683.1pt" class="diving">
+  <span class="line"><span><b>Scuba Diving cert. (x5)</b>: Open Water, Advanced Open Water, Enriched Air Nitrox, Rescue Diver, Master Scuba Diver (NAUI).</span></span>
+</li>
+<li style="--y:695.0pt">
+  <span class="line"><span>English (C1, full professional; 5+ years of remote work in English for UK and US companies), Portuguese (native),</span></span>
+  <span class="line"><span>Spanish (fluent reading).</span></span>
+</li>
+<li style="--y:719.0pt">
+  <span class="line"><span><b>Signifyd “Values VIP: Tenacious” </b>– award for technical excellence, by employee vote (Feb 2024).</span></span>
+</li>
+<li style="--y:730.9pt">
+  <span class="line"><span><b>Oceanman Rio de Janeiro </b>– 3rd place, age group 30–39, 10 km open-water swim (Sep 2025). Time: 3h09.</span></span>
+</li>
+</ul>
+<footer style="--y:756.0pt">
+  <span class="line"><span>WAVEWATCH III® is a registered trademark of NOAA’s National Weather Service, used here only to refer to that software.</span></span>
+</footer>
+<aside aria-hidden="true"><i>2/<a href="#page2">2</a></i></aside>
+</section>
+</body></html>
