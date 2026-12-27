@@ -14,3 +14,4 @@ Decision, Result, Lessons. [`NOTES.md`](../NOTES.md) has the rules.
 | 2026-11-09 | [archify draws one size of word](2026-11-09-archify-draws-one-size-of-word.md) | site, topics, tooling | closed |
 | 2026-11-09 | [search does not name a fork's parent](2026-11-09-search-does-not-name-a-forks-parent.md) | site, topics, forks, tooling | open |
 | 2026-11-11 | [the site read headings the README dropped](2026-11-11-the-site-read-headings-the-readme-dropped.md) | site, readme, tooling | closed |
+| 2026-12-27 | [reading order in the CV](2026-12-27-reading-order.md) | cv, tooling | closed |
