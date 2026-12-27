@@ -73,7 +73,7 @@ def page(meta, md, pages, posts):
     up = "" if meta["dir"] == "." else "../"
     body = blocks(md, up)
     cut = body.index("<hr>") if "<hr>" in body else len(body)
-    listed = posts_line(posts, up)
+    listed = posts_list(posts, up)
     switch = " - ".join(
         f"<b>{p['locale']}</b>" if p is meta
         else f'<a href="{up}{"" if p["dir"] == "." else p["dir"] + "/"}" hreflang="{p["lang"]}" lang="{p["lang"]}">{p["locale"]}</a>'
@@ -128,12 +128,12 @@ def load_posts():
     return out
 
 
-def posts_line(posts, up):
+def posts_list(posts, up):
     if not posts:
         return ""
-    items = " - ".join(
-        f'<a href="{up}posts/{p["slug"]}/">{html.escape(p["title"])}</a>' for p in posts)
-    return f"<p>posts: {items}</p>"
+    items = "\n".join(
+        f'  <li><a href="{up}posts/{p["slug"]}/">{html.escape(p["title"])}</a></li>' for p in posts)
+    return f"<p>posts:</p>\n<ul>\n{items}\n</ul>"
 
 
 def post_page(post):

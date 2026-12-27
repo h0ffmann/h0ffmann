@@ -3,7 +3,7 @@ lang: ja
 locale: ja
 dir: ja
 title: hffmnn
-description: マテウス・ホフマン、31歳、ブラジル
+description: マテウス・ホフマン、32歳、ブラジル
 ---
 # hffmnn
 
@@ -13,6 +13,6 @@ description: マテウス・ホフマン、31歳、ブラジル
 
 執筆 - [投稿](https://medium.com/@mhoffmann) - [エッセイ](https://hoffmagic.substack.com) - [論文](https://aixiv.online/abs/2611.01104)
 
-31歳 ブラジル
+32歳 ブラジル
 
 [piabrota の索引](https://piabrota.art) - [marola の索引](https://github.com/marola-dev) - [私の索引](./llms.txt)

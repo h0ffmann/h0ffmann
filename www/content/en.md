@@ -3,7 +3,7 @@ lang: en
 locale: en
 dir: .
 title: hffmnn
-description: matheus hoffmann, 31, brazil
+description: matheus hoffmann, 32, brazil
 ---
 # hffmnn
 
@@ -13,6 +13,6 @@ description: matheus hoffmann, 31, brazil
 
 writing - [posts](https://medium.com/@mhoffmann) - [essays](https://hoffmagic.substack.com) - [paper](https://aixiv.online/abs/2611.01104)
 
-31yo Brazil
+32yo Brazil
 
 [piabrota index](https://piabrota.art) - [marola index](https://github.com/marola-dev) - [my index](./llms.txt)
