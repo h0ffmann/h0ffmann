@@ -57,6 +57,8 @@ def blocks(md, up):
     md = re.sub(r"(?m)^[ \t]*<!--.*-->[ \t]*\n?", "", md)
     for b in re.split(r"\n\s*\n", md):
         b = b.strip()
+        if not b:
+            continue
         if b == "---":
             out.append("<hr>")
         elif re.match(r"#{1,6} ", b):
@@ -118,7 +120,7 @@ def load_posts():
         stem = path.stem
         slug = stem[11:] if re.match(r"\d{4}-\d{2}-\d{2}-", stem) else stem
         out.append({
-            "slug": slug,
+            "slug": meta.get("slug", slug),
             "date": meta.get("date", ""),
             "title": meta["title"].strip('"'),
             "md": md,
@@ -162,7 +164,7 @@ def post_page(post):
     <h1>{html.escape(post['title'])}</h1>
     <p>{html.escape(post['date'])}</p>
   </header>
-  {chr(10).join(body)}
+{chr(10).join(body)}
   <br>
   <hr>
   <footer><a href="{up}/">hffmnn</a> · <a href="{up}/llms.txt">llms.txt</a></footer>
@@ -184,6 +186,10 @@ def build():
     }
     for post in posts:
         files[f"posts/{post['slug']}/index.html"] = post_page(post)
+        if post["slug"] == "ww3-gpu-1-0-1-release":
+            files["posts/ww3-gpu-is-ready-to-shine/index.html"] = (
+                '<!doctype html><title>ww3-gpu 1.0.1 release</title>'
+                '<meta http-equiv="refresh" content="0;url=../ww3-gpu-1-0-1-release/">\n')
     # The index for language models is the repository's own, served beside the pages.
     files["llms.txt"] = (ROOT.parent / "llms.txt").read_text(encoding="utf-8")
     return files
