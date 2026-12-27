@@ -3,7 +3,7 @@ lang: pt-BR
 locale: pt
 dir: pt-br
 title: hffmnn
-description: matheus hoffmann, 31 anos, brasil
+description: matheus hoffmann, 32 anos, brasil
 ---
 # hffmnn
 
@@ -13,6 +13,6 @@ description: matheus hoffmann, 31 anos, brasil
 
 escrita - [posts](https://medium.com/@mhoffmann) - [ensaios](https://hoffmagic.substack.com) - [artigo](https://aixiv.online/abs/2611.01104)
 
-31 anos, Brasil
+32 anos, Brasil
 
 [índice piabrota](https://piabrota.art) - [índice marola](https://github.com/marola-dev) - [meu índice](./llms.txt)
