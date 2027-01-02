@@ -37,11 +37,15 @@
 </p>
 <ul>
 <li style="--y:294.7pt" class="dash">
-  <span class="line"><span>Brazil’s National Ocean Observation and Monitoring Network (<a href="https://renomo.org.br/home">ReNOMO</a>) uses our software for in-house</span></span>
-  <span class="line"><span>weather forecasts. We translated 344 of 1,023 WAVEWATCH III routines from Fortran to C++ for CPUs,</span></span>
-  <span class="line"><span>RTX 4090 and H100 GPUs. Separate tests against MetOcean 7.14 showed a 2.35× speedup on CPU and 18.68×</span></span>
-  <span class="line"><span>on the RTX 4090. Wave heights matched the Fortran output bit for bit. <a href="https://github.com/h0ffmann/ww3-gpu">GitHub</a> | <a href="https://aixiv.online/abs/2611.01104">aiXiv</a></span></span>
-  <span class="line"><span>We plan to submit our research paper to <i>Ocean Modelling</i> in January 2027.</span></span>
+  <span class="line"><span>Developed C++ kernels for WAVEWATCH III using Kokkos, contributing to the port of 344 of 1,023</span></span>
+  <span class="line"><span>Fortran routines to CPUs and NVIDIA RTX 4090 and H100 GPUs.</span></span>
+</li>
+<li style="--y:318.61pt" class="dash">
+  <span class="line"><span>Measured speedups of 2.35× on CPU and 18.68× on the RTX 4090 in separate tests against MetOcean 7.14.</span></span>
+  <span class="line"><span>Verified that wave heights matched the Fortran output bit for bit. <a href="https://github.com/h0ffmann/ww3-gpu">GitHub</a> | <a href="https://aixiv.online/abs/2611.01104">aiXiv</a></span></span>
+</li>
+<li style="--y:342.52pt" class="dash">
+  <span class="line"><span>Brazil’s National Ocean Observation and Monitoring Network (<a href="https://renomo.org.br/home">ReNOMO</a>) uses this code for in-house weather forecasts.</span></span>
 </li>
 </ul>
 <h3 style="--y:359.85pt">
