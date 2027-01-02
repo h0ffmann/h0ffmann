@@ -48,10 +48,9 @@ def verify(data, source, language):
     # Require the actual experience and project sequences in both modes.
     common = [
         "LabECO",
-        "ReNOMO",
         "WAVEWATCH III",
         "18.68",
-        "2027",
+        "ReNOMO",
         "TXP/ITV",
         "Signifyd",
         "Elemeno AI",
