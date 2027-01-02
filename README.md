@@ -33,7 +33,6 @@ I’m a staff software and machine learning engineer based in Brazil. I build ba
 - [skills.piabrota.art](https://skills.piabrota.art): collection of agent skills
 - `hermes.piabrota.art`: private Hermes Agent (FOSS) instance
 - `rig.piabrota.art`: private OpenRig (FOSS) instance
-- Partnerships or white-label requests: whitelabel [at] piabrota.art
 
 **Technical skills and background**
 
